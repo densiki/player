@@ -12,3 +12,4 @@ Kоманда: Рябинин, Сапельников, Куликов, Яшен�
 
 ## Сущности (будущие таблицы MySQL)
 - Чё нибудь
+demo_js  demo_py  init-project.js  init_project.py  player  README.md  scripts 
