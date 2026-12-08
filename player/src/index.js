@@ -6,4 +6,4 @@ const port = process.env.PORT || 3000;
 app.get('/', (req, res) => res.send('Hello, player!'));
 
 app.listen(port, () => console.log());
-
+app.get('/healt', (req, res) => res.json({ status: 'ok' }));
