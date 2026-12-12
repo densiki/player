@@ -1,6 +1,9 @@
+#Запуск проекта и тест работоспособности
+cd player
 npm install express
 npm install -D eslint
 npm start
+curl localhost:3000/health
 
 # Название проекта
 
@@ -13,4 +16,3 @@ Kоманда: Рябинин Михаил Евгеньевич, Сапельн�
 ## Сущности (будущие таблицы MySQL)
 - Чё нибудь
 demo_js  demo_py  init-project.js  init_project.py  player  README.md  scripts 
-curl localhost:3000/health
