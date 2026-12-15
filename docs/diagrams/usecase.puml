@@ -1,0 +1,29 @@
+@startuml
+left to right direction
+actor "Слушатель" as Listener
+actor "Администратор" as Admin
+
+rectangle "Музыкальный плеер Player" {
+  usecase "Зарегистрироваться" as UC1
+  usecase "Войти в систему" as UC2
+  usecase "Найти трек" as UC3
+  usecase "Запустить воспроизведение" as UC4
+  usecase "Собрать плейлист" as UC5
+  usecase "Загрузить трек" as UC6
+  usecase "Управлять пользователями" as UC7
+}
+
+Listener --> UC1
+Listener --> UC2
+Listener --> UC3
+Listener --> UC4
+Listener --> UC5
+
+Admin --> UC6
+Admin --> UC7
+Admin --|> Listener
+
+UC4 .> UC2 : include
+UC5 .> UC2 : include
+UC6 .> UC2 : include
+@enduml

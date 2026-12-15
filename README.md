@@ -15,3 +15,14 @@ Kоманда: Рябинин Михаил Евгеньевич, Сапельн�
 ## Сущности (будущие таблицы MySQL)
 
 demo_js  demo_py  init-project.js  init_project.py  player  README.md  scripts 
+
+## Диаграммы
+
+### Варианты использования
+![Use case](docs/diagrams/usecase.png)
+
+### Классы
+![Classes](docs/diagrams/classes.png)
+
+### Последовательность
+![Sequence](docs/diagrams/sequence.png)

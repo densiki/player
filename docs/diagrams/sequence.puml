@@ -1,0 +1,19 @@
+@startuml
+actor Слушатель as Client
+participant "Player API\n(Express)" as API
+database MySQL
+
+Client -> API : GET /tracks/42/stream
+API -> MySQL : SELECT * FROM tracks WHERE id = 42
+MySQL --> API : строка трека
+
+alt трек найден и доступен
+  API --> Client : 200 OK (аудиопоток)
+  Client -> API : POST /history
+  API -> MySQL : INSERT INTO listening_history
+  MySQL --> API : OK
+  API --> Client : 201 Created
+else трек не найден
+  API --> Client : 404 Not Found (JSON)
+end
+@enduml

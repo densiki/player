@@ -1,0 +1,40 @@
+@startuml
+class User {
+  +id: int
+  +name: string
+  +email: string
+  +passwordHash: string
+}
+
+class Track {
+  +id: int
+  +title: string
+  +durationSec: int
+  +fileUrl: string
+}
+
+class Artist {
+  +id: int
+  +name: string
+  +country: string
+}
+
+class Playlist {
+  +id: int
+  +title: string
+  +isPublic: boolean
+  +createdAt: date
+}
+
+class PlaylistTrack {
+  +id: int
+  +position: int
+  +addedAt: date
+}
+
+User "1" --> "0..*" Playlist : создаёт
+Playlist "1" *-- "0..*" PlaylistTrack : содержит
+PlaylistTrack "0..*" --> "1" Track : ссылается на
+Artist "1" --> "0..*" Track : исполняет
+User "0..1" --> "0..*" Track : загрузил
+@enduml
